@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b1f24" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Mapa Ambiental 2026</title>
+</head>
+<body>
+    <div id="viewer"></div>
+
+    <div id="toolbar">
+        <button id="fit-btn" title="Enquadrar mapa">&#9974;</button>
+        <span id="offline-indicator" class="hidden">Offline</span>
+    </div>
+
+    <div id="overlay">
+        <div id="progress-box">
+            <div id="progress-text">Carregando mapa...</div>
+            <div id="progress-track"><div id="progress-bar"></div></div>
+        </div>
+        <div id="error-box" class="hidden"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
